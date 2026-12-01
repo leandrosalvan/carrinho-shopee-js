@@ -1,0 +1,15 @@
+{
+  "name": "carrinho-shopee-js",
+  "version": "1.0.0",
+  "description": "Carrinho de compras no terminal, inspirado na Shopee, feito com Node.js",
+  "type": "module",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
